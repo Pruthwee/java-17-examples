@@ -1,19 +1,19 @@
 plugins {
    id 'java'
-   id 'info.solidsoft.pitest' version '1.7.0'
+   id 'info.solidsoft.pitest' version '1.15.0'
 }
 
 repositories {
    mavenCentral()
 }
 
-sourceCompatibility = JavaVersion.VERSION_17
-targetCompatibility = JavaVersion.VERSION_17
+sourceCompatibility = JavaVersion.VERSION_21
+targetCompatibility = JavaVersion.VERSION_21
 
 dependencies {
-   implementation 'org.slf4j:slf4j-api:2.0.3'
-   implementation 'org.slf4j:slf4j-simple:2.0.3'
-   testImplementation 'org.testng:testng:7.6.1'
+   implementation 'org.slf4j:slf4j-api:2.0.16'
+   implementation 'org.slf4j:slf4j-simple:2.0.16'
+   testImplementation 'org.testng:testng:7.10.2'
 }
 
 test {

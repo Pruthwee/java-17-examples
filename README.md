@@ -1,19 +1,19 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Java15](https://img.shields.io/badge/java-17-blue)](https://img.shields.io/badge/java-17-blue)
-[![Gradle](https://img.shields.io/badge/gradle-v7-blue)](https://img.shields.io/badge/gradle-v7-blue)
+[![Java21](https://img.shields.io/badge/java-21-blue)](https://img.shields.io/badge/java-21-blue)
+[![Gradle](https://img.shields.io/badge/gradle-v8.5-blue)](https://img.shields.io/badge/gradle-v8.5-blue)
 ![Build and Test](https://github.com/jveverka/java-17-examples/workflows/Build%20and%20Test/badge.svg)
 
-# Java 17 examples
+# Java 21 examples
 
 *This project is __WIP__* ! Stay tuned.
 
-This project aggregates examples of new Java and JVM features between versions 12 and 17 
-as well as practical java examples tailored for Java 17.
+This project aggregates examples of new Java and JVM features between versions 12 and 21 
+as well as practical java examples tailored for Java 21.
 
 ### Environment setup
 Make sure following software is installed on your PC.
-* [OpenJDK 17](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot) or later.
-* [Gradle 7.3](https://gradle.org/install/) or later
+* [OpenJDK 21](https://adoptium.net/releases.html?variant=openjdk21&jvmVariant=hotspot) or later.
+* [Gradle 8.5](https://gradle.org/install/) or later
 * [docker.io 20.x](https://www.docker.com/) or later 
 
 Please check [system requirements](docs/system-requirements.md) before. 
@@ -21,7 +21,7 @@ Please check [system requirements](docs/system-requirements.md) before.
 ### Compile & Test
 Most examples are build by top-level gradle project.
 ```
-gradle clean build test installDist distZip
+./gradlew clean build test installDist distZip
 ```
 
 ### Examples
@@ -38,13 +38,14 @@ gradle clean build test installDist distZip
   * [JEP 360: Sealed Classes (Preview)](https://openjdk.java.net/jeps/360)
   * [JEP 371: Hidden Classes](https://openjdk.java.net/jeps/371)
 
-### JDK12 - JDK17 Features
+### JDK12 - JDK21 Features
 * JDK12 [2019-03-19] [Feature list](https://openjdk.java.net/projects/jdk/12/)
 * JDK13 [2019-09-17] [Feature list](https://openjdk.java.net/projects/jdk/13/)
 * JDK14 [2020-03-17] [Feature list](https://openjdk.java.net/projects/jdk/14/)
 * JDK15 [2020-09-15] [Feature list](https://openjdk.java.net/projects/jdk/15/)
 * JDK16 [2021-03-16] [Feature list](https://openjdk.java.net/projects/jdk/16/)
 * JDK17 [2021-09-14] [Feature list](https://openjdk.java.net/projects/jdk/17/)
+* JDK21 [2023-09-19] [Feature list](https://openjdk.java.net/projects/jdk/21/)
 
 ### References
 [Java 11 examples](https://github.com/jveverka/java-11-examples) 
